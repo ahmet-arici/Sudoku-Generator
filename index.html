@@ -2,89 +2,11 @@
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Çini Sudoku</title>
-<meta name="description" content="Çözdükçe çini panosu açılan Türkçe sudoku. Dört zorluk, günün bulmacası, açıklamalı ipuçları ve yazdırma.">
-<link rel="canonical" href="https://ahmetarici.tr/Sudoku-Generator/">
-<meta property="og:title" content="Çini Sudoku">
-<meta property="og:description" content="Çözdükçe çini panosu açılan Türkçe sudoku.">
-<meta property="og:locale" content="tr_TR">
-<meta property="og:url" content="https://ahmetarici.tr/Sudoku-Generator/">
-<meta name="theme-color" content="#e6eef4">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})();</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Reem+Kufi:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://ahmetarici.tr/sudoku.html">
+<meta http-equiv="refresh" content="0; url=https://ahmetarici.tr/sudoku.html">
+<script>location.replace('https://ahmetarici.tr/sudoku.html')</script>
 </head>
-<body>
-<header class="top">
-  <h1>Çini Sudoku</h1>
-  <div class="top-actions">
-    <button class="quiet" id="statsBtn" type="button">İstatistik</button>
-    <button class="quiet" id="printBtn" type="button">Yazdır</button>
-    <button class="quiet" id="themeBtn" type="button">Koyu</button>
-  </div>
-</header>
-
-<main class="game">
-  <section class="play" aria-label="Oyun tahtası">
-    <div class="status">
-      <strong id="levelName"></strong>
-      <span id="mistakes"></span>
-      <button class="clock" id="pauseBtn" type="button"><span id="clock">00:00</span><span id="pauseLabel">Duraklat</span></button>
-    </div>
-    <div class="board-wrap">
-      <div class="board" id="board" role="group" aria-label="Sudoku tahtası. Ok tuşlarıyla gezin, 1-9 ile yazın."></div>
-      <div class="veil" id="veil" hidden><p id="veilText"></p><button class="solid" id="resumeBtn" type="button">Devam et</button></div>
-    </div>
-  </section>
-
-  <section class="panel" aria-label="Oyun araçları">
-    <div class="levels" id="levels" role="group" aria-label="Yeni oyun"></div>
-    <div class="tools">
-      <button type="button" id="undoBtn">Geri al</button>
-      <button type="button" id="eraseBtn">Sil</button>
-      <button type="button" id="notesBtn" aria-pressed="false">Not al</button>
-      <button type="button" id="hintBtn">İpucu</button>
-    </div>
-    <div class="pad" id="pad" role="group" aria-label="Rakamlar"></div>
-    <div class="hint" id="hint" hidden>
-      <div aria-live="polite"><h2 id="hintTitle"></h2><p id="hintText"></p></div>
-      <div class="hint-actions"><button class="solid" id="hintNext" type="button"></button><button class="quiet" id="hintClose" type="button">Kapat</button></div>
-    </div>
-    <div class="won" id="won" hidden>
-      <h2>Pano tamam</h2><p id="wonText"></p>
-      <button class="solid" id="againBtn" type="button">Yeni bulmaca</button>
-      <button class="quiet" id="revealBtn" type="button">Rakamları göster</button>
-    </div>
-    <details class="more" id="more">
-      <summary>Ayarlar ve kısayollar</summary>
-      <label><input type="checkbox" id="optErrors"> Yanlış rakamı hemen göster</label>
-      <label><input type="checkbox" id="optClean"> Rakam yazınca ilgili notları sil</label>
-      <button class="quiet" id="autoNotesBtn" type="button">Tüm notları doldur</button>
-      <p class="keys">Klavye: <kbd>1</kbd>–<kbd>9</kbd> yaz, <kbd>N</kbd> not, <kbd>H</kbd> ipucu, <kbd>P</kbd> duraklat, <kbd>Ctrl</kbd>+<kbd>Z</kbd> geri al</p>
-    </details>
-  </section>
-</main>
-
-<p class="sr" id="live" aria-live="polite"></p>
-
-<dialog id="confirmDlg"><form method="dialog"><h2>Yeni oyuna geçilsin mi?</h2><p>Şu anki oyunun silinecek.</p>
-  <div class="row"><button class="solid" value="yes">Yeni oyun</button><button class="quiet" value="no">Oyuna dön</button></div></form></dialog>
-
-<dialog id="statsDlg"><form method="dialog"><h2>İstatistik</h2><table id="statsTable"></table><p id="streak"></p>
-  <div class="row"><button class="solid">Kapat</button></div></form></dialog>
-
-<dialog id="printDlg"><form method="dialog"><h2>Bulmaca yazdır</h2>
-  <label>Zorluk <select id="printLevel"></select></label>
-  <label>Bulmaca sayısı <select id="printCount"><option>1</option><option>2</option><option selected>4</option><option>6</option></select></label>
-  <label class="check"><input type="checkbox" id="printSolutions" checked> Çözümleri ayrı sayfaya ekle</label>
-  <div class="row"><button class="solid" value="print" id="printGo">Yazdır</button><button class="quiet" value="no">Vazgeç</button></div></form></dialog>
-
-<div id="sheet" aria-hidden="true"></div>
-<noscript>Bu oyun için JavaScript gerekiyor.</noscript>
-<script type="module" src="js/app.js"></script>
-</body>
+<body><p>Sudoku taşındı: <a href="https://ahmetarici.tr/sudoku.html">ahmetarici.tr/sudoku.html</a></p></body>
 </html>
